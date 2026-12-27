@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>depthai_ros2</name>
+  <version>0.0.0</version>
+  <description>ROS2 package for depthai integration</description>
+  <maintainer email="your_email@example.com">your_name</maintainer>
+  <license>Apache License 2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <build_depend>rclpy</build_depend>
+  <build_depend>depthai</build_depend>
+  <build_depend>opencv-python</build_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>depthai</exec_depend>
+  <exec_depend>opencv-python</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
